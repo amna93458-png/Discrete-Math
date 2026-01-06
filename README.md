@@ -16,6 +16,7 @@ It helps to understand how Selection Sort, Bubble Sort, Insertion Sort, Merge So
 
 ## Usage
 Download or clone this project to your computer.
+
 Open terminal/command prompt and navigate to the project directory.
 Run the main program on terminal with command:
 #### python main1.py
